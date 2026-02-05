@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  direction: rtl;
+  background: #ffffff;
+  color: #444;
+  text-align: center;
+}
+
+/* الهيدر */
+header {
+  padding: 60px 20px 45px;
+  background: linear-gradient(135deg, #ff8fab, #ffc2d1);
+  color: white;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+header p {
+  margin-top: 12px;
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+/* الصناديق */
+section {
+  padding: 25px 15px;
+}
+
+.section-box {
+  background: #ffffff;
+  margin: auto;
+  padding: 30px 25px;
+  width: 92%;
+  max-width: 700px;
+  border-radius: 25px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+  animation: fadeUp 1s ease;
+  transition: 0.3s;
+}
+
+.section-box:hover {
+  transform: translateY(-5px);
+}
+
+.section-box h2 {
+  color: #ff4d6d;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 18px;
+}
+
+.section-box p {
+  line-height: 2;
+  font-size: 16px;
+}
+
+/* معرض الصور */
+.six-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.six-gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 18px;
+  transition: 0.35s;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.six-gallery img:hover {
+  transform: scale(1.07);
+}
+
+/* موبايل */
+@media (max-width: 600px) {
+  .six-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+}
+
+/* الصوتيات */
+audio {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+/* الفوتر */
+footer {
+  padding: 25px;
+  color: #aaa;
+  font-size: 15px;
+}
+
+/* تأثير دخول الصناديق */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  background: linear-gradient(135deg, #ffafcc, #ffe6f0);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: white;
+  width: 340px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  animation: fadeIn 1.5s ease;
+}
+
+.login-box h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+.login-box h2 {
+  color: #ff4d6d;
+  margin: 10px 0;
+}
+
+.love-text {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 20px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #e63950;
+  transform: scale(1.03);
+}
+
+#error {
+  color: #e63950;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

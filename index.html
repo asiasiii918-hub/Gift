@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>دخول خاص ❤️</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="login-box">
+    <h1>❤️</h1>
+    <h2>أهلاً بحب حياتي</h2>
+    <p class="love-text">
+      الصفحة دي مش بتفتح لأي حد…  
+      دي بتفتح لقلب واحد بس 💕  
+      لو إنتِ هنا، يبقى إنتِ الأمان والروح وكل الحكاية.
+    </p>
+
+    <input type="password" id="password" placeholder="اكتبي السر اللي بينا 🤍">
+    <button onclick="checkPassword()">دخول قلبي</button>
+
+    <p id="error"></p>
+  </div>
+
+  <script>
+    function checkPassword() {
+      var password = document.getElementById("password").value;
+      var correctPassword = "24/6"; // غيره
+
+      if (password === correctPassword) {
+        localStorage.setItem("login", "true");
+        window.location.href = "home.html";
+      } else {
+        document.getElementById("error").innerText =
+          "مش أي حد يعرف السر ده… جربي تاني يا قلبي 💔";
+      }
+    }
+  </script>
+
+</body>
+</html>
